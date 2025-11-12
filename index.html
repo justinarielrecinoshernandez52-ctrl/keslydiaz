@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Explorando el Metaverso — Guía Didáctica</title>
+<meta name="description" content="Explorando el Metaverso — Guía didáctica para bachillerato: qué es, tecnologías, aplicaciones, economía virtual, riesgos y actividades prácticas." />
+<style>
+  :root{
+    --bg-start:#0b0320;
+    --bg-end:#2b0836;
+    --panel: rgba(255,255,255,0.04);
+    --muted:#c8c1d8;
+    --text:#eef4ff;
+    --accent1:#9b5cf6;
+    --accent2:#ff5fa8;
+    --card:#0f1020;
+    --glass: rgba(255,255,255,0.03);
+    --max-width:1150px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;background:linear-gradient(180deg,var(--bg-start) 0%, var(--bg-end) 100%); color:var(--text); -webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .container{max-width:var(--max-width);margin:24px auto;padding:20px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .brand{display:flex;gap:12px;align-items:center}
+  .logo{width:60px;height:60px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:900;color:#071027;box-shadow:0 8px 40px rgba(155,92,246,0.10);font-size:18px}
+  .title{font-weight:800;letter-spacing:0.2px}
+  .subtitle{color:var(--muted);font-size:13px}
+  nav ul{display:flex;gap:12px;list-style:none;padding:0;margin:0;flex-wrap:wrap}
+  nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600;border:1px solid transparent}
+  nav a:hover{background:var(--glass);border-color:rgba(255,255,255,0.03)}
+  .hero{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:18px;align-items:start}
+  .panel{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 8px 30px rgba(6,6,12,0.45)}
+  .hero h1{font-size:clamp(1.6rem,2.6vw,2.4rem);color:var(--accent1);margin:0}
+  .muted{color:var(--muted);line-height:1.55}
+  main{margin-top:22px;display:grid;gap:18px}
+  .card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);box-shadow:0 6px 24px rgba(6,8,12,0.5)}
+  .card h2{color:var(--accent2);margin-bottom:8px}
+  .media{border-radius:10px;overflow:hidden;margin-bottom:12px;border:1px solid rgba(255,255,255,0.02)}
+  .media img{width:100%;height:auto;display:block;object-fit:cover}
+  .btn{display:inline-block;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#041026;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:800;box-shadow:0 10px 30px rgba(155,92,246,0.10)}
+  footer{margin-top:24px;text-align:center;color:var(--muted);padding:18px;font-size:14px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .list{padding-left:18px;color:var(--muted);margin-top:8px}
+  .note{font-size:0.95rem;color:var(--muted);margin-top:8px}
+  @media(max-width:980px){.hero{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
+  @media(max-width:520px){.logo{width:52px;height:52px;font-size:16px}}
+  /* fallback placeholder for images (if JS disabled/onerror fails) */
+  .img-fallback{background:linear-gradient(90deg,#0b0812,#1a0626);display:flex;align-items:center;justify-content:center;color:var(--muted);height:220px}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand" aria-hidden="false">
+        <div class="logo">MV</div>
+        <div>
+          <div class="title">Explorando el Metaverso</div>
+          <div class="subtitle">Guía didáctica — Kelsy Arturo Díaz Ramírez</div>
+        </div>
+      </div>
+
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="metaverso.html">Metaverso</a></li>
+          <li><a href="informatica_cuantica.html">Informática Cuántica</a></li>
+          <li><a href="iot_robotica.html">IoT y Robótica</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="panel" role="region" aria-labelledby="hero-title">
+        <h1 id="hero-title">Explorando el Metaverso — Guía Didáctica</h1>
+        <p class="muted" style="margin-top:8px">
+          Introducción práctica y conceptual al metaverso: tecnologías que lo hacen posible, aplicaciones reales, economía digital, riesgos y actividades para proyectos de bachillerato.
+        </p>
+        <p class="muted" style="margin-top:8px">
+          Encontrarás definiciones claras, ejemplos actuales y actividades para que puedas crear un proyecto o presentación con fundamento técnico y social.
+        </p>
+
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" href="#tecnologias">Ver tecnologías</a>
+          <a class="btn" href="#aplicaciones" style="background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)">Ver aplicaciones</a>
+        </div>
+      </div>
+
+      <aside class="panel media" aria-hidden="false">
+        <picture>
+          <source srcset="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80" type="image/jpeg">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Usuario con casco de realidad virtual" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1200&q=80'">
+        </picture>
+        <div class="muted" style="margin-top:10px;font-size:13px">Casco de realidad virtual — puerta a experiencias inmersivas.</div>
+      </aside>
+    </section>
+
+    <main>
+      <!-- 1: Qué es -->
+      <section id="que-es" class="card" aria-labelledby="q-title">
+        <h2 id="q-title">1. ¿Qué es el Metaverso?</h2>
+        <p class="muted" style="margin-top:8px">
+          El metaverso es un ecosistema de espacios digitales persistentes en los que personas y máquinas interactúan en tiempo real. Incluye mundos 3D inmersivos (VR), entornos aumentados sobre el mundo real (AR) y plataformas sociales interconectadas con economías digitales propias.
+        </p>
+
+        <div class="grid-2" style="margin-top:12px">
+          <div>
+            <p class="muted"><strong>Elementos clave:</strong></p>
+            <ul class="list">
+              <li>Mundos 3D y avatares persistentes.</li>
+              <li>Sistemas de identidad y perfiles digitales.</li>
+              <li>Propiedad digital verificada (objetos, terrenos, vestimenta).</li>
+              <li>Interoperabilidad entre plataformas cuando es posible.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="muted"><strong>Acceso:</strong> desde gafas VR/AR para inmersión completa, o desde navegadores y apps móviles para experiencias menos inmersivas.</p>
+            <p class="note">Actividad breve: en 150 palabras, compara una experiencia web 2D con una experiencia inmersiva en el metaverso.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2: Tecnologías -->
+      <section id="tecnologias" class="card" aria-labelledby="t-title">
+        <h2 id="t-title">2. Tecnologías que lo hacen posible</h2>
+        <div class="media">
+          <picture>
+            <source srcset="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1600&q=80" type="image/jpeg">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1200&q=80" alt="Gafas VR y controladores" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1512268140016-2f443c5f6b87?auto=format&fit=crop&w=1200&q=80'">
+          </picture>
+        </div>
+
+        <p class="muted" style="margin-top:8px">Capas tecnológicas principales:</p>
+        <ul class="list" style="margin-top:8px">
+          <li><strong>Motores 3D (Unity, Unreal):</strong> renderizado en tiempo real, físicas y herramientas de edición.</li>
+          <li><strong>Hardware:</strong> cascos VR, gafas AR, sensores de posición, cámaras 3D y controladores hápticos.</li>
+          <li><strong>Redes y latencia:</strong> 5G y optimizaciones para interacción en tiempo real.</li>
+          <li><strong>Blockchain y NFTs:</strong> identidad, propiedad y transacciones verificables.</li>
+          <li><strong>Inteligencia artificial:</strong> NPCs, asistentes y personalización de contenido.</li>
+        </ul>
+        <p class="note">Proyecto sugerido: crea un prototipo simple en un editor 3D web y documenta qué componentes tecnológicos necesitarías para hacerlo accesible en VR.</p>
+      </section>
+
+      <!-- 3: Aplicaciones -->
+      <section id="aplicaciones" class="card" aria-labelledby="a-title">
+        <h2 id="a-title">3. Aplicaciones actuales</h2>
+        <div class="media">
+          <picture>
+            <source srcset="https://images.unsplash.com/photo-1504805572947-34fad45aed93?auto=format&fit=crop&w=1600&q=80" type="image/jpeg">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1504805572947-34fad45aed93?auto=format&fit=crop&w=1200&q=80" alt="Evento virtual masivo" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80'">
+          </picture>
+        </div>
+
+        <p class="muted" style="margin-top:8px">Sectores con implementaciones reales:</p>
+        <ul class="list" style="margin-top:8px">
+          <li><strong>Educación:</strong> laboratorios virtuales, recorridos históricos y prácticas seguras.</li>
+          <li><strong>Entretenimiento:</strong> conciertos, festivales y experiencias sociales masivas.</li>
+          <li><strong>Trabajo:</strong> oficinas 3D para diseño colaborativo y presentaciones inmersivas.</li>
+          <li><strong>Comercio:</strong> tiendas y marketplaces de bienes digitales.</li>
+          <li><strong>Salud:</strong> simulaciones para formación médica y terapias asistidas por VR.</li>
+        </ul>
+        <p class="note">Actividad: investiga un caso real (p. ej. museo virtual) y resume cómo mejora la experiencia educativa frente a métodos tradicionales.</p>
+      </section>
+
+      <!-- 4: Economía virtual -->
+      <section id="economia" class="card" aria-labelledby="e-title">
+        <h2 id="e-title">4. Economía virtual y propiedad digital</h2>
+        <div class="media">
+          <picture>
+            <source srcset="https://images.unsplash.com/photo-1611078485093-4df374c5b295?auto=format&fit=crop&w=1600&q=80" type="image/jpeg">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1611078485093-4df374c5b295?auto=format&fit=crop&w=1200&q=80" alt="Criptomonedas y tokens" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=1200&q=80'">
+          </picture>
+        </div>
+
+        <p class="muted" style="margin-top:8px">
+          Mercados dentro del metaverso: bienes y servicios digitales que tienen valor real. Blockchain y NFTs aportan confianza y verificación sobre la propiedad.
+        </p>
+        <ul class="list" style="margin-top:8px">
+          <li><strong>NFTs:</strong> certifican unicidad de objetos digitales (arte, terrenos, ropa de avatar).</li>
+          <li><strong>Criptomonedas:</strong> facilitan pagos y transferencias dentro de plataformas.</li>
+          <li><strong>Monetización:</strong> venta directa, suscripciones, eventos de pago y economía generada por usuarios.</li>
+        </ul>
+        <p class="note">Actividad práctica: analiza un marketplace de NFT y explica los pasos para crear, registrar y vender un token digital.</p>
+      </section>
+
+      <!-- 5: Riesgos -->
+      <section id="riesgos" class="card" aria-labelledby="r-title">
+        <h2 id="r-title">5. Riesgos, ética y el futuro</h2>
+        <div class="media">
+          <picture>
+            <source srcset="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1600&q=80" type="image/jpeg">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1200&q=80" alt="Privacidad y seguridad digital" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1505673542672-5f6a6b8f7a6b?auto=format&fit=crop&w=1200&q=80'">
+          </picture>
+        </div>
+
+        <p class="muted" style="margin-top:8px">Principales retos y consideraciones:</p>
+        <ul class="list" style="margin-top:8px">
+          <li><strong>Privacidad:</strong> gestión de datos biométricos y de comportamiento.</li>
+          <li><strong>Seguridad:</strong> estafas, suplantación de identidad y vulnerabilidades en economías digitales.</li>
+          <li><strong>Inclusión:</strong> hardware costoso y acceso limitado pueden aumentar brechas.</li>
+          <li><strong>Regulación:</strong> falta de marcos legales claros sobre jurisdicción, impuestos y derechos digitales.</li>
+        </ul>
+
+        <p class="muted" style="margin-top:8px">Visión a futuro: integración con IA, IoT y potencialmente computación cuántica para experiencias más ricas y seguras, siempre que se acompañe de estándares y cooperación global.</p>
+      </section>
+
+      <!-- Actividades y enlaces finales -->
+      <section class="card" style="text-align:center">
+        <h3 style="color:var(--accent2)">Actividades y recursos</h3>
+        <p class="muted" style="margin-top:8px">Proyecto propuesto: diseña un recorrido educativo de 3 escenas y documenta tecnologías, públicos, recursos y evaluación de aprendizaje.</p>
+        <div style="margin-top:12px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+          <a class="btn" href="informatica_cuantica.html">Ir a Informática Cuántica</a>
+          <a class="btn" href="iot_robotica.html">Ir a IoT y Robótica</a>
+        </div>
+      </section>
+
+      <!-- Créditos -->
+      <section class="card">
+        <strong>Creado por: Kelsy Arturo Díaz Ramírez_Sección 1-4</strong>
+        <div class="muted" style="margin-top:8px;font-size:13px">Contenido elaborado para bachillerato — explicaciones, actividades y recursos de apoyo.</div>
+      </section>
+    </main>
+
+    <footer>
+      <div>Sección 1-4 — Explorando el Metaverso — Guía didáctica</div>
+    </footer>
+  </div>
+</body>
+</html>

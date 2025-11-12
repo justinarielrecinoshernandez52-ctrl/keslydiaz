@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Informática Cuántica — Guía Didáctica</title>
+<meta name="description" content="Guía didáctica de informática cuántica: conceptos, algoritmos, aplicaciones y actividades para bachillerato." />
+<style>
+  :root{
+    --bg:#061225;
+    --panel: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    --card:#071a2b;
+    --accent:#06b6d4; /* cian */
+    --accent-2:#2dd4bf;
+    --muted:#98b7c9;
+    --text:#e6fbff;
+    --glass: rgba(255,255,255,0.03);
+    --max-w:1150px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .container{max-width:var(--max-w);margin:24px auto;padding:20px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .brand{display:flex;gap:12px;align-items:center}
+  .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:900;color:#052026;box-shadow:0 10px 30px rgba(6,182,212,0.08);font-size:18px}
+  .site-title{font-weight:800;letter-spacing:0.2px}
+  .site-sub{color:var(--muted);font-size:13px}
+  nav ul{display:flex;gap:12px;list-style:none;padding:0;margin:0;flex-wrap:wrap}
+  nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600;border:1px solid transparent}
+  nav a:hover{background:var(--glass);border-color:rgba(255,255,255,0.03)}
+  .hero{display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:18px;align-items:start}
+  .panel{background:var(--panel); padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);box-shadow:0 8px 28px rgba(2,10,18,0.5)}
+  .hero h1{font-size:clamp(1.6rem,2.6vw,2.4rem);color:var(--accent);margin:0}
+  .muted{color:var(--muted);line-height:1.6}
+  main{margin-top:20px;display:grid;gap:18px}
+  .card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);box-shadow:0 6px 20px rgba(2,10,18,0.6)}
+  .card h2{color:var(--accent-2);margin-bottom:8px}
+  .media{border-radius:10px;overflow:hidden;margin-bottom:12px;border:1px solid rgba(255,255,255,0.02)}
+  .media img{width:100%;height:auto;display:block;object-fit:cover}
+  .btn{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#041826;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:800;box-shadow:0 10px 30px rgba(6,182,212,0.08)}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .list{padding-left:18px;color:var(--muted);margin-top:8px}
+  .note{font-size:0.95rem;color:var(--muted);margin-top:8px}
+  footer{margin-top:22px;text-align:center;color:var(--muted);padding:18px;font-size:14px}
+  @media(max-width:980px){.hero{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
+  @media(max-width:520px){.logo{width:48px;height:48px}}
+  /* image fallback block for accessibility if image fails and JS disabled */
+  .img-fallback{background:linear-gradient(90deg,#021428,#042833);display:flex;align-items:center;justify-content:center;color:var(--muted);height:220px;border-radius:10px}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand" aria-hidden="false">
+        <div class="logo">IQ</div>
+        <div>
+          <div class="site-title">INFORMÁTICA CUÁNTICA</div>
+          <div class="site-sub">Guía didáctica — Kelsy Arturo Díaz Ramírez</div>
+        </div>
+      </div>
+
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="metaverso.html">Metaverso</a></li>
+          <li><a href="informatica_cuantica.html">Informática Cuántica</a></li>
+          <li><a href="iot_robotica.html">IoT y Robótica</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="panel">
+        <h1 id="hero-title">Informática Cuántica — Guía Didáctica</h1>
+        <p class="muted" style="margin-top:8px">
+          Una introducción clara y práctica a la computación cuántica: qué son los qubits, cómo funcionan los algoritmos cuánticos, aplicaciones actuales y actividades para proyectos escolares de bachillerato.
+        </p>
+
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" href="#conceptos">Ir a conceptos</a>
+          <a class="btn" href="#aplicaciones" style="background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">Ir a aplicaciones</a>
+        </div>
+      </div>
+
+      <aside class="panel media" aria-hidden="false">
+        <picture>
+          <source srcset="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=1600&q=80" type="image/jpeg">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=1200&q=80" alt="Representación de qubits y superposición" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1584697964366-6c55d2b46d0a?auto=format&fit=crop&w=1200&q=80'">
+        </picture>
+        <div class="muted" style="margin-top:10px;font-size:13px">Qubits visualizados artísticamente — base de la computación cuántica.</div>
+      </aside>
+    </section>
+
+    <main>
+      <!-- conceptos -->
+      <section id="conceptos" class="card" aria-labelledby="c-title">
+        <h2 id="c-title">Conceptos básicos (explicación para bachillerato)</h2>
+        <div class="grid-2" style="margin-top:8px">
+          <div>
+            <p class="muted"><strong>Bit vs Qubit:</strong> un bit clásico vale 0 o 1. Un qubit puede estar en <em>superposición</em> permitiendo que represente 0 y 1 simultáneamente hasta que lo midamos.</p>
+            <p class="muted" style="margin-top:8px"><strong>Superposición:</strong> propiedad cuántica que permite combinaciones de estados; en términos prácticos, abre la posibilidad de procesar muchas configuraciones al mismo tiempo.</p>
+            <p class="muted" style="margin-top:8px"><strong>Entrelazamiento:</strong> correlación fuerte entre qubits: medir uno afecta instantáneamente al otro, independientemente de la distancia, y es esencial para el poder de algunos algoritmos cuánticos.</p>
+          </div>
+
+          <div>
+            <p class="muted"><strong>Puertas cuánticas:</strong> operaciones que cambian el estado de qubits (ej.: Hadamard H para crear superposición, CNOT para entrelazar).</p>
+            <p class="muted" style="margin-top:8px"><strong>Medición:</strong> proceso final que convierte un estado cuántico en un resultado clásico (0 o 1). La probabilidad de cada resultado viene determinada por los coeficientes del estado.</p>
+            <p class="note">Ejemplo simple: aplicar H a un qubit en 0 produce una probabilidad del 50% de medir 0 y 50% de medir 1.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- algoritmos -->
+      <section id="algoritmos" class="card" aria-labelledby="a-title">
+        <h2 id="a-title">Algoritmos importantes (resumen)</h2>
+        <div class="media">
+          <picture>
+            <source srcset="https://images.unsplash.com/photo-1581092334557-7b8c465a84cf?auto=format&fit=crop&w=1600&q=80" type="image/jpeg">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1581092334557-7b8c465a84cf?auto=format&fit=crop&w=1200&q=80" alt="Laboratorio de computación cuántica" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1584697964366-6c55d2b46d0a?auto=format&fit=crop&w=1200&q=80'">
+          </picture>
+        </div>
+
+        <p class="muted" style="margin-top:8px"><strong>Algoritmo de Shor (resumen):</strong> factoriza números grandes exponencialmente más rápido que los mejores algoritmos clásicos conocidos; tiene impacto en la seguridad de cifrados RSA.</p>
+        <p class="muted" style="margin-top:8px"><strong>Algoritmo de Grover (resumen):</strong> acelera la búsqueda en listas no ordenadas, reduciendo operaciones de N a ~√N; útil para ciertos problemas de búsqueda y optimización.</p>
+        <p class="muted" style="margin-top:8px"><strong>Simulación cuántica:</strong> muchos algoritmos cuánticos se diseñan para simular sistemas físicos (química, materiales) donde los métodos clásicos son ineficientes.</p>
+      </section>
+
+      <!-- aplicaciones -->
+      <section id="aplicaciones" class="card" aria-labelledby="ap-title">
+        <h2 id="ap-title">Aplicaciones reales y casos de uso</h2>
+        <div class="media">
+          <picture>
+            <source srcset="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=1600&q=80" type="image/jpeg">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=1200&q=80" alt="Representación de aplicaciones cuánticas" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504805572947-34fad45aed93?auto=format&fit=crop&w=1200&q=80'">
+          </picture>
+        </div>
+
+        <ul class="list">
+          <li><strong>Química y farmacología:</strong> simular moléculas complejas para diseñar fármacos y materiales.</li>
+          <li><strong>Optimización:</strong> logística, rutas y asignación de recursos en sectores como transporte y energía.</li>
+          <li><strong>Finanzas:</strong> modelado de riesgos y optimización de carteras.</li>
+          <li><strong>Criptografía:</strong> tanto una amenaza (algoritmos que rompen sistemas actuales) como una oportunidad (cifrado cuántico).</li>
+        </ul>
+
+        <p class="note" style="margin-top:8px">Actividad sugerida: usar IBM Quantum Experience para ejecutar un circuito H + medida y presentar los resultados (gráfica de frecuencias) con una breve explicación.</p>
+      </section>
+
+      <!-- tecnologia y retos -->
+      <section id="tecnologia" class="card" aria-labelledby="t2-title">
+        <h2 id="t2-title">Tecnología, retos y corrección de errores</h2>
+        <div class="grid-2" style="margin-top:8px">
+          <div>
+            <p class="muted"><strong>Tipos de qubits:</strong> superconductores (IBM, Google), iones atrapados (IonQ), fotónicos (basados en luz). Cada tecnología tiene ventajas y limitaciones.</p>
+            <p class="muted" style="margin-top:8px"><strong>De coh erencia:</strong> los qubits pierden su estado por interferencias (temperatura, vibración); mantener coherencia es uno de los mayores desafíos.</p>
+          </div>
+          <div>
+            <p class="muted"><strong>Corrección de errores cuánticos:</strong> debido al ruido, se necesita codificación redundante y protocolos para detectar y corregir errores — todavía en investigación activa.</p>
+            <p class="note" style="margin-top:8px">Proyecto técnico: investiga un tipo de qubit y explica su principio de funcionamiento y sus ventajas/desventajas en 300 palabras.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- recursos -->
+      <section id="recursos" class="card" aria-labelledby="r-title">
+        <h2 id="r-title">Recursos para aprender y practicar</h2>
+        <div class="grid-2" style="margin-top:8px">
+          <div>
+            <ul class="list">
+              <li><strong>IBM Quantum Experience:</strong> plataforma gratuita para ejecutar circuitos en qubits reales y simuladores.</li>
+              <li><strong>Qiskit (Python):</strong> biblioteca para crear, simular y ejecutar circuitos cuánticos.</li>
+              <li><strong>Cirq (Google):</strong> herramientas para experimentar con algoritmos cuánticos.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="muted">Lecturas recomendadas: "Quantum Computation and Quantum Information" (Nielsen & Chuang) para profundizar; tutoriales introductorios en Coursera y edX.</p>
+          </div>
+        </div>
+
+        <p class="note" style="margin-top:8px">Idea de trabajo de curso: construir un informe donde muestres un circuito simple, ejecutes 100 veces, recolectes frecuencias y expliques por qué aparecen esas probabilidades.</p>
+      </section>
+
+      <!-- navegación final -->
+      <section class="card" style="text-align:center">
+        <h3 style="color:var(--accent-2)">Visita los otros temas</h3>
+        <div style="margin-top:12px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+          <a class="btn" href="metaverso.html">Metaverso</a>
+          <a class="btn" href="iot_robotica.html">IoT y Robótica</a>
+        </div>
+      </section>
+
+      <!-- crédito -->
+      <section class="card">
+        <strong>Creado por: Kelsy Arturo Díaz Ramírez_Sección 1-4</strong>
+        <div class="muted" style="margin-top:8px;font-size:13px">Contenido adaptado para bachillerato — explicaciones, actividades y recursos prácticos.</div>
+      </section>
+    </main>
+
+    <footer>
+      <div>Sección 1-4 — Informática Cuántica — Guía didáctica</div>
+    </footer>
+  </div>
+</body>
+</html>

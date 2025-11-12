@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>IoT y Robótica — Guía Didáctica</title>
+<meta name="description" content="Guía didáctica sobre Internet de las Cosas (IoT) y Robótica: conceptos, componentes, usos, ventajas y actividades educativas." />
+<style>
+  :root{
+    --bg:#061f17;
+    --panel:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));
+    --card:#0a3023;
+    --accent:#10b981; /* verde lima */
+    --accent-2:#3b82f6; /* azul metálico */
+    --muted:#a7c7b4;
+    --text:#e9fff5;
+    --glass:rgba(255,255,255,0.04);
+    --max-w:1150px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .container{max-width:var(--max-w);margin:24px auto;padding:20px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .brand{display:flex;gap:12px;align-items:center}
+  .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:900;color:#002015;box-shadow:0 10px 30px rgba(16,185,129,0.1);font-size:18px}
+  .site-title{font-weight:800;letter-spacing:0.2px}
+  .site-sub{color:var(--muted);font-size:13px}
+  nav ul{display:flex;gap:12px;list-style:none;flex-wrap:wrap}
+  nav a{padding:8px 12px;border-radius:10px;font-weight:600;border:1px solid transparent}
+  nav a:hover{background:var(--glass);border-color:rgba(255,255,255,0.05)}
+  .hero{display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:18px;align-items:start}
+  .panel{background:var(--panel);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 8px 28px rgba(0,30,20,0.6)}
+  .hero h1{font-size:clamp(1.6rem,2.6vw,2.4rem);color:var(--accent);margin:0}
+  .muted{color:var(--muted);line-height:1.6}
+  main{margin-top:20px;display:grid;gap:18px}
+  .card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 6px 20px rgba(0,30,20,0.6)}
+  .card h2{color:var(--accent-2);margin-bottom:8px}
+  .media{border-radius:10px;overflow:hidden;margin-bottom:12px}
+  .media img{width:100%;height:auto;display:block;object-fit:cover}
+  .btn{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#002015;padding:10px 14px;border-radius:10px;font-weight:800;box-shadow:0 10px 30px rgba(16,185,129,0.1)}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .list{padding-left:18px;color:var(--muted);margin-top:8px}
+  .note{font-size:0.95rem;color:var(--muted);margin-top:8px}
+  footer{margin-top:22px;text-align:center;color:var(--muted);padding:18px;font-size:14px}
+  @media(max-width:980px){.hero{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
+  @media(max-width:520px){.logo{width:48px;height:48px}}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">IR</div>
+        <div>
+          <div class="site-title">IoT y Robótica</div>
+          <div class="site-sub">Guía didáctica — Kelsy Arturo Díaz Ramírez</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="metaverso.html">Metaverso</a></li>
+          <li><a href="informatica_cuantica.html">Informática Cuántica</a></li>
+          <li><a href="iot_robotica.html">IoT y Robótica</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="panel">
+        <h1>Internet de las Cosas (IoT) y Robótica</h1>
+        <p class="muted" style="margin-top:8px">
+          Aprende cómo los dispositivos inteligentes y la robótica están transformando la vida diaria, la industria y la educación. Conoce sus componentes, usos y retos actuales.
+        </p>
+
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" href="#conceptos">Ver conceptos</a>
+          <a class="btn" href="#aplicaciones" style="background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">Aplicaciones</a>
+        </div>
+      </div>
+
+      <aside class="panel media">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&w=1600&q=80" alt="Robot industrial e IoT" onerror="this.src='https://images.unsplash.com/photo-1581091012184-7b7d316b2d5c?auto=format&fit=crop&w=1600&q=80'">
+        <div class="muted" style="margin-top:10px;font-size:13px">Robots y sensores conectados a Internet — ejemplo de IoT industrial.</div>
+      </aside>
+    </section>
+
+    <main>
+      <!-- conceptos -->
+      <section id="conceptos" class="card">
+        <h2>Conceptos básicos</h2>
+        <div class="grid-2" style="margin-top:8px">
+          <div>
+            <p class="muted"><strong>IoT (Internet of Things):</strong> red de objetos físicos con sensores, software y conectividad que permite recopilar e intercambiar datos.</p>
+            <p class="muted" style="margin-top:8px"><strong>Robótica:</strong> rama de la ingeniería que diseña y programa máquinas capaces de realizar tareas de forma automática.</p>
+            <p class="muted" style="margin-top:8px"><strong>Convergencia IoT-Robótica:</strong> cuando los robots se conectan a la red para recibir instrucciones o enviar información en tiempo real.</p>
+          </div>
+          <div>
+            <p class="muted"><strong>Sensores y actuadores:</strong> los sensores detectan información (temperatura, luz, distancia) y los actuadores ejecutan acciones (mover, encender, girar).</p>
+            <p class="muted" style="margin-top:8px"><strong>Microcontroladores:</strong> el “cerebro” de un sistema IoT. Ejemplo: Arduino, Raspberry Pi, ESP32.</p>
+            <p class="note">Actividad: dibuja un esquema de IoT mostrando sensores, internet y un actuador (ej.: sistema de riego automático).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- arquitectura -->
+      <section id="arquitectura" class="card">
+        <h2>Arquitectura de un sistema IoT</h2>
+        <div class="media">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238?auto=format&fit=crop&w=1600&q=80" alt="Arquitectura IoT" onerror="this.src='https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&w=1600&q=80'">
+        </div>
+        <ul class="list">
+          <li><strong>Percepción:</strong> sensores recopilan datos del entorno.</li>
+          <li><strong>Conectividad:</strong> redes (Wi-Fi, Bluetooth, 5G) transmiten la información.</li>
+          <li><strong>Procesamiento:</strong> microcontroladores o servidores analizan los datos.</li>
+          <li><strong>Aplicación:</strong> los resultados se muestran o ejecutan acciones (por ejemplo, encender luces o enviar alertas).</li>
+        </ul>
+      </section>
+
+      <!-- aplicaciones -->
+      <section id="aplicaciones" class="card">
+        <h2>Aplicaciones de IoT y Robótica</h2>
+        <div class="grid-2" style="margin-top:8px">
+          <div>
+            <p class="muted"><strong>Domótica:</strong> control inteligente del hogar (luces, puertas, cámaras).</p>
+            <p class="muted" style="margin-top:8px"><strong>Industria 4.0:</strong> robots conectados y automatización de líneas de producción.</p>
+            <p class="muted" style="margin-top:8px"><strong>Salud:</strong> dispositivos portátiles que monitorean signos vitales y envían datos médicos.</p>
+          </div>
+          <div>
+            <p class="muted"><strong>Agricultura:</strong> sensores para controlar humedad del suelo y robots recolectores.</p>
+            <p class="muted" style="margin-top:8px"><strong>Transporte:</strong> autos autónomos y sistemas de tráfico inteligentes.</p>
+            <p class="note">Actividad: investiga un ejemplo real de IoT en tu país y explica cómo mejora la calidad de vida.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ventajas y retos -->
+      <section id="ventajas" class="card">
+        <h2>Ventajas y retos</h2>
+        <ul class="list">
+          <li><strong>Ventajas:</strong> eficiencia, automatización, reducción de errores y ahorro de recursos.</li>
+          <li><strong>Retos:</strong> seguridad de datos, privacidad, mantenimiento y costos iniciales.</li>
+        </ul>
+        <p class="note">Idea de proyecto: crear un mini robot controlado por Wi-Fi con Arduino y una app de celular.</p>
+      </section>
+
+      <!-- recursos -->
+      <section id="recursos" class="card">
+        <h2>Recursos educativos</h2>
+        <div class="grid-2" style="margin-top:8px">
+          <div>
+            <ul class="list">
+              <li><strong>Tinkercad:</strong> simulador gratuito para circuitos y robótica.</li>
+              <li><strong>Arduino IDE:</strong> entorno para programar placas electrónicas.</li>
+              <li><strong>MIT App Inventor:</strong> herramienta visual para crear apps que controlen IoT.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="muted">Explora tutoriales sobre IoT en sitios como Wokwi o YouTube. Intenta conectar un sensor DHT11 y mostrar la temperatura en tu celular.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- navegación final -->
+      <section class="card" style="text-align:center">
+        <h3 style="color:var(--accent)">Visita los otros temas</h3>
+        <div style="margin-top:12px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+          <a class="btn" href="metaverso.html">Metaverso</a>
+          <a class="btn" href="informatica_cuantica.html">Informática Cuántica</a>
+        </div>
+      </section>
+
+      <!-- crédito -->
+      <section class="card">
+        <strong>Creado por: Kelsy Arturo Díaz Ramírez_Sección 1-4</strong>
+        <div class="muted" style="margin-top:8px;font-size:13px">Guía didáctica para bachillerato — con conceptos, ejemplos y recursos actualizados.</div>
+      </section>
+    </main>
+
+    <footer>
+      <div>Sección 1-4 — IoT y Robótica — Guía didáctica</div>
+    </footer>
+  </div>
+</body>
+</html>
